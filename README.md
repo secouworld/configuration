@@ -2,46 +2,34 @@
 
 🟩 **Catégorie :** Autre  
 📁 **Secteur :** Nouvelles catégories consolidées — Configuration  
-🔗 **Lien :** https://github.com/secouworld/configuration
+🔗 **Dépôt :** https://github.com/secouworld/configuration
 
-## Description
-Ressources documentaires et modèles de configuration système.
+## Objectif
 
-## Domaines / Métiers / Consoles concernés
-- Dotfiles
-- configurations et déploiement
+Documentation et modèles de configuration système à adapter. Le dépôt fournit une première ressource vérifiée et un exemple inoffensif; il n’installe ni n’applique automatiquement de configuration.
 
-## Fonctionnalités prévues
-- Exemples documentés et modèles à adapter
+## Contenu
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+- [`RESSOURCES.md`](RESSOURCES.md) : projet de référence officiel `chezmoi`, licence du code MIT vérifiée et limites d’utilisation.
+- [`docs/categorie-concernee.md`](docs/categorie-concernee.md) : périmètre et pistes du dépôt.
+- Exemple ci-dessous : configuration Git avec valeurs fictives.
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## Exemple de configuration Git
 
-## Classement et suivi
+Remplacez les valeurs avant usage. Ne publiez jamais de jetons, mots de passe, clés privées ou autres secrets.
 
-- **Catégorie :** Autre
-- **Secteur :** Nouvelles catégories consolidées — Configuration
-- **Lien :** https://github.com/secouworld/configuration
-- **Description :** Ressources documentaires et modèles de configuration système.
+```ini
+[user]
+    name = Your Name
+    email = you@example.com
 
-## Fonctionnalités prévues
+[core]
+    editor = code --wait
+    autocrlf = true
+```
 
-- Exemples documentés et modèles à adapter
+Le projet [`chezmoi`](https://github.com/twpayne/chezmoi) (MIT) documente la gestion des fichiers personnels de configuration. Examinez les changements avant application; une licence libre ne rend pas les dotfiles sûrs à publier.
 
-## Structure
+## Statut et licence
 
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
-
-## Statut
-
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
-Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
+Le guide de ressources et cet exemple sont disponibles; les outils métier supplémentaires restent à développer. Le dépôt est sous licence MIT — voir [`LICENSE`](LICENSE). La licence des logiciels et contenus référencés reste distincte.
