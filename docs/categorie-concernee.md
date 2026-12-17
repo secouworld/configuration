@@ -1,4 +1,4 @@
-# Nouvelles catégories — Configuration
+# Nouvelles catégories consolidées — Configuration
 
 Ressources documentaires et modèles de configuration système.
 

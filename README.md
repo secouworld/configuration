@@ -1,7 +1,7 @@
 # configuration
 
 🟩 **Catégorie :** Autre  
-📁 **Secteur :** Nouvelles catégories — Configuration  
+📁 **Secteur :** Nouvelles catégories consolidées — Configuration  
 🔗 **Lien :** https://github.com/secouworld/configuration
 
 ## Description
@@ -26,7 +26,7 @@ Ressources documentaires et modèles de configuration système.
 ## Classement et suivi
 
 - **Catégorie :** Autre
-- **Secteur :** Nouvelles catégories — Configuration
+- **Secteur :** Nouvelles catégories consolidées — Configuration
 - **Lien :** https://github.com/secouworld/configuration
 - **Description :** Ressources documentaires et modèles de configuration système.
 
