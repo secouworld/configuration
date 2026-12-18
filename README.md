@@ -32,4 +32,15 @@ Le projet [`chezmoi`](https://github.com/twpayne/chezmoi) (MIT) documente la ges
 
 ## Statut et licence
 
-Le guide de ressources et cet exemple sont disponibles; les outils métier supplémentaires restent à développer. Le dépôt est sous licence MIT — voir [`LICENSE`](LICENSE). La licence des logiciels et contenus référencés reste distincte.
+Le guide de démarrage et la fiche de contrôle sont disponibles; les outils
+métier supplémentaires restent à développer. Le dépôt est sous licence MIT —
+voir [`LICENSE`](LICENSE). La licence des logiciels et contenus référencés
+reste distincte.
+
+## Guide pratique
+
+- [Gérer ses configurations avec chezmoi](TUTORIEL.md)
+- [Fiche de contrôle dotfiles](docs/fiche-dotfiles.md)
+
+Le guide recommande de relire chaque diff avant application et de ne jamais
+publier de secrets.
